@@ -1,2 +1,2 @@
-# exercioJavascript
+# exercicioJavascript
 Exercios Javascript
