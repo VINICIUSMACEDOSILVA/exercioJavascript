@@ -1,33 +1,80 @@
-// // //alert - APRESENTA UMA MENSAGEM NA TELA
+//COMO APRESENTAR UMA MENSSAGEM NA TELA
 
-// window.alert("ola professor")
+// Exibe uma janela de alerta com a mensagem "Ola Turma do Borges". 
+// window.alert("Ola Turma do Borges")  
 
-// //confirm - PERGUNTA COM OK/ CANCELA (Retorna true or false)
+// Exibe uma janela com OK/Cancelar perguntando "O Jonas vai Casar!". 
+// window.confirm("O Jonas vai Casar!")  
 
-// window.confirm("o Jonas vai casar")
-//     // //Prompt - PEGA O TEXTO DA TELA
-//     / window.prompt("qual o seu nome?")
+// Exibe uma caixa pedindo que o usuário digite algo. 
+// window.prompt("Qual o seu nome?")  
 
-/*
-COMENTARIO TEXTO
+// Exemplos de comentários em JavaScript.
+//Comentario em linha  
+/*  
+Comentario em texto  
 */
 
-// console.log("MULTIMIDIA")
+// console.log("Multimidia")  
+// Exibe no console do navegador a palavra "Multimidia".
 
-// let nome = prompt("informe seu nome.")
+// let nome = prompt("Informe o seu nome: ")  
+// Abre uma caixa para o usuário digitar o nome e guarda o texto digitado na variável 'nome'.
 
-// console.log("Bem Vindo!" + nome)
+// console.log("Bem vindo! " + nome)  
+// Exibe no console "Bem vindo!" seguido do nome digitado pelo usuário.
 
-// let numero1 = Number.parseInt(prompt("digite o primeiro numero: "))
-// let numero2 = Number.parseInt(prompt("digite o segundo numero: "))
+// let numero1 = prompt("Digite o primeiro número: ") 
+// Pede ao usuário um número, mas o valor é armazenado como TEXTO (string).
 
-// let result = numero1 + numero2
+// let numero2 = prompt("Digite o segundo número: ") 
+// Pede o segundo número, também armazenado como texto.
 
-// console.log(result)
+// let resultado = numero1 + numero2 
+// Aqui ocorre *concatenação*, não soma. Ex.: "2" + "3" = "23".
 
-let numero1 = Number.parseFloat(prompt("digite o primeiro numero: "))
-let numero2 = Number.parseFloat(prompt("digite o segundo numero: "))
 
-let result = numero1 + numero2
+// let numero1 = Number.parseInt(prompt("Digite o primeiro número: ")) 
+// Converte o valor digitado para INTEIRO (parseInt).
 
-console.log(result)
+// let numero2 = Number.parseInt(prompt("Digite o segundo número: ")) 
+// Converte o segundo valor para inteiro.
+
+// let resultado = numero1 + numero2 
+// Agora sim: soma entre inteiros.
+
+
+
+// let numero1 = Number.parseFloat(prompt("Digite o primeiro número: ")) 
+// Converte o valor digitado para número REAL (com casas decimais).
+
+// let numero2 = Number.parseFloat(prompt("Digite o segundo número: ")) 
+// Converte o segundo valor para real.
+
+// let resultado = numero1 + numero2 
+// Soma entre números reais.
+
+// console.log(resultado) 
+// Exibe o resultado da última soma no console.
+
+let idade = window.prompt("Qual sua idade?")
+
+if (idade >= 18) {
+    console.log("Maior de Idade! Da-lheee")
+} else {
+    console.log("Você é menor de idade!")
+}
+
+switch (idade) {
+    case "18":
+        console.log("Maior de Idade!")
+        break;
+
+    case "27":
+        console.log("Esta perto do 30!")
+        break;
+
+    default:
+        console.log("Nada a dizer")
+        break;
+}

@@ -31,15 +31,21 @@ onresize = () => {
     }
 }
 
-function myFunction(imgs) {
-  // Get the expanded image
-  var expandImg = document.getElementById("expandedImg");
-  // Get the image text
-  var imgText = document.getElementById("imgtext");
-  // Use the same src in the expanded image as the image being clicked on from the grid
-  expandImg.src = imgs.src;
-  // Use the value of the alt attribute of the clickable image as text inside the expanded image
-  imgText.innerHTML = imgs.alt;
-  // Show the container element (hidden with CSS)
-  expandImg.parentElement.style.display = "block";
-}
+const cafePrincipal = document.getElementById("cafePrincipal");
+const cafeNome = document.querySelector(".cafe-nome");
+const thumbs = document.querySelectorAll(".thumb");
+
+thumbs.forEach(thumb => {
+    thumb.addEventListener("click", () => {
+
+        // Troca imagem grande
+        cafePrincipal.src = thumb.dataset.img;
+
+        // Troca nome
+        cafeNome.textContent = thumb.dataset.nome;
+
+        // Atualiza destaque
+        thumbs.forEach(t => t.classList.remove("active"));
+        thumb.classList.add("active");
+    });
+});
